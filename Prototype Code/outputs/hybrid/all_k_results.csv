@@ -1,0 +1,6 @@
+K,team_position_cases,cases_with_observed_in_cohort_signings,candidate_pool,baseline_type,ALS_Hit_Rate@K,ALS_Precision@K,ALS_Recall@K,Hybrid_Hit_Rate@K,Hybrid_Precision@K,Hybrid_Recall@K,Control_Hit_Rate@K,Control_Precision@K,Control_Recall@K,mean_ALS_candidate_coverage,mean_content_candidate_coverage,mean_Hybrid_candidate_coverage,mean_cold_start_rate,mean_rank_all_latency_ms,mean_training_seconds,mean_matrix_density
+1,32,14,restricted_evidence_backed_nonexhaustive,history_popularity,0.142857,0.142857,0.107143,0.142857,0.142857,0.107143,0.142857,0.142857,0.107143,1.0,1.0,1.0,0.0,25.833812,3.899414,0.054711
+3,32,14,restricted_evidence_backed_nonexhaustive,history_popularity,0.357143,0.119048,0.321429,0.357143,0.119048,0.321429,0.285714,0.119048,0.285714,1.0,1.0,1.0,0.0,25.833812,3.899414,0.054711
+5,32,14,restricted_evidence_backed_nonexhaustive,history_popularity,0.428571,0.1,0.428571,0.5,0.1,0.464286,0.642857,0.142857,0.642857,1.0,1.0,1.0,0.0,25.833812,3.899414,0.054711
+7,32,14,restricted_evidence_backed_nonexhaustive,history_popularity,0.642857,0.102041,0.642857,0.642857,0.102041,0.642857,0.857143,0.132653,0.857143,1.0,1.0,1.0,0.0,25.833812,3.899414,0.054711
+10,32,14,restricted_evidence_backed_nonexhaustive,history_popularity,1.0,0.107143,1.0,0.928571,0.1,0.928571,1.0,0.107143,1.0,1.0,1.0,1.0,0.0,25.833812,3.899414,0.054711

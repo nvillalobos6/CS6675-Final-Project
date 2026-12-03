@@ -1,0 +1,70 @@
+{
+  "offseason": 2024,
+  "cutoff": "2024-03-11",
+  "outcome_window": "2024-03-13 to 2024-03-26",
+  "candidate_count": 40,
+  "recorded_signings": 30,
+  "teams": [
+    "DEN",
+    "KC",
+    "BUF",
+    "PHI",
+    "GB",
+    "TEN",
+    "JAX",
+    "LAC"
+  ],
+  "positions": [
+    "WR",
+    "CB",
+    "RB",
+    "S"
+  ],
+  "k_values": [
+    1,
+    3,
+    5,
+    7,
+    10
+  ],
+  "feature_years": [
+    2022,
+    2023
+  ],
+  "content_weight": 0.3,
+  "control": "number of historical teams per player (not expert player-quality ranks)",
+  "historical_roster_seasons": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+  ],
+  "model_backend": "numpy",
+  "training_seconds_once": 3.8994139719870873,
+  "matrix_shape": [
+    32,
+    8036
+  ],
+  "ALS_factor_bytes": 516352,
+  "feature_weights": {
+    "WR": "receiving_yards .40, receptions .20, receiving_tds .25, targets .15",
+    "RB": "rushing_yards .35, rushing_tds .25, receiving_yards .20, receptions .20",
+    "CB": "def_pass_defended .35, def_interceptions .30, def_tackles_solo .20, def_tackle_assists .15",
+    "S": "def_tackles_solo .30, def_tackle_assists .15, def_interceptions .30, def_pass_defended .25"
+  },
+  "method": "min-max normalize per team-position candidate pool for ALS; min-max normalize within full position candidate cohort per nflverse feature; weight sum, renormalize if a component is missing.",
+  "limitations": [
+    "Candidate cohort is outcome-enriched and nonexhaustive; not full-market accuracy.",
+    "Observed signing labels are incomplete relative to the NFL market.",
+    "K=10 approaches or exceeds some position cohort sizes, leading to saturation.",
+    "Only 2024 offseason is available as a dated real-data test cohort.",
+    "K variants are paired measurements on the same cases, not independent samples.",
+    "Content weights are prespecified heuristics, not optimized on 2024 labels.",
+    "The source is retrospective but feature seasons are strictly before 2024."
+  ],
+  "generated_utc": "2026-12-01T16:05:08.967658+00:00"
+}

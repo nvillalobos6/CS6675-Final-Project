@@ -1,0 +1,40 @@
+{
+  "title": "2024 restricted pre-cutoff free-agent dataset for ALS vs hybrid test",
+  "candidate_rows": 40,
+  "signing_rows": 30,
+  "candidate_positions": {
+    "RB": 11,
+    "S": 11,
+    "CB": 10,
+    "WR": 8
+  },
+  "signing_positions": {
+    "RB": 10,
+    "S": 9,
+    "WR": 7,
+    "CB": 4
+  },
+  "cutoff": "2024-03-11",
+  "outcome_window": {
+    "start": "2024-03-13",
+    "end": "2024-03-26"
+  },
+  "eligible_source_date_max": "2024-03-11",
+  "signing_date_min": "2024-03-13",
+  "signing_date_max": "2024-03-19",
+  "content_source": "nflverse stats_player 2022-23 REG; downloaded by nflreadpy on first run",
+  "content_source_api": "https://nflreadpy.nflverse.com/api/load_functions/",
+  "candidate_source_urls_count": 10,
+  "signing_source_urls_count": 24,
+  "file_sha256": {
+    "candidates_2024.csv": "c3cbb881eabd996b08516a5cce16f3b13643b4ef76b7f5dd4879c8a6cded58e9",
+    "signings_2024.csv": "60236f6bc37939ec399ff8bba91bcb73e75a38de45f02c863e790809a356ef0a"
+  },
+  "scope_limitations": [
+    "No claim of complete league-wide 2024 candidate pool",
+    "No claim of exhaustive signings for each team-position",
+    "Current source-backed cohort is enriched with documented signed players",
+    "No content data or historical rosters bundled: first run downloads real source rows on user Mac"
+  ],
+  "row_provenance": "All included candidates/signings include a dated reference and source_url; confirmation of every underlying external webpage is not repeated by the script."
+}

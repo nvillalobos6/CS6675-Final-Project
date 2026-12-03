@@ -1,0 +1,44 @@
+{
+  "candidate_count": 40,
+  "signing_count": 30,
+  "positions": {
+    "CB": 10,
+    "RB": 11,
+    "S": 11,
+    "WR": 8
+  },
+  "signings_by_position": {
+    "CB": 4,
+    "RB": 10,
+    "S": 9,
+    "WR": 7
+  },
+  "signings_by_team": {
+    "DET": 1,
+    "JAX": 3,
+    "MIA": 1,
+    "TEN": 3,
+    "BAL": 1,
+    "CHI": 1,
+    "CIN": 2,
+    "GB": 2,
+    "LAC": 1,
+    "NE": 2,
+    "NYG": 1,
+    "PHI": 2,
+    "WAS": 2,
+    "CAR": 1,
+    "DEN": 1,
+    "LA": 1,
+    "TB": 1,
+    "ATL": 1,
+    "BUF": 2,
+    "KC": 1
+  },
+  "cutoff": "2024-03-11",
+  "outcome_window": "2024-03-13 to 2024-03-26",
+  "scope": "Restricted evidence-backed candidate cohort, not all league-wide UFA players",
+  "ids_source": "https://raw.githubusercontent.com/dynastyprocess/data/master/files/db_playerids.csv",
+  "pre_cutoff_rank": "https://www.nfl.com/news/top-101-nfl-free-agents-of-2024-the-original-ranking",
+  "limited_rankings": 31
+}
